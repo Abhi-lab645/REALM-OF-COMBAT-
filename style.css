@@ -1,0 +1,444 @@
+:root {
+    --bg-dark: #0a0a0a;
+    --bg-darker: #050505;
+    --text-primary: #e0e0e0;
+    --text-secondary: #a0a0a0;
+    --accent-gold: #c6a87c;
+    --accent-red: #8a1c1c;
+    --font-heading: 'Cinzel', serif;
+    --font-body: 'Lato', sans-serif;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: var(--bg-dark);
+    color: var(--text-primary);
+    font-family: var(--font-body);
+    line-height: 1.6;
+    overflow-x: hidden;
+}
+
+
+h1,
+h2,
+h3 {
+    font-family: var(--font-heading);
+    text-transform: uppercase;
+    letter-spacing: 2px;
+}
+
+h1 {
+    font-size: 3rem;
+    margin-bottom: 20px;
+    color: var(--text-primary);
+    text-shadow: 0 0 10px rgba(0, 0, 0, 0.8);
+}
+
+h2 {
+    font-size: 2.5rem;
+    margin-bottom: 30px;
+    color: var(--accent-gold);
+    border-bottom: 2px solid var(--accent-red);
+    display: inline-block;
+    padding-bottom: 10px;
+}
+
+h3 {
+    font-size: 1.5rem;
+    color: var(--text-primary);
+    margin-bottom: 10px;
+}
+
+p {
+    font-size: 1.1rem;
+    color: var(--text-secondary);
+    max-width: 800px;
+    margin: 0 auto 20px auto;
+}
+
+
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+
+.btn {
+    display: inline-block;
+    padding: 15px 30px;
+    font-family: var(--font-heading);
+    font-weight: 700;
+    font-size: 1.2rem;
+    text-decoration: none;
+    border: 2px solid var(--accent-gold);
+    color: var(--accent-gold);
+    background: rgba(0, 0, 0, 0.6);
+    cursor: pointer;
+    margin: 10px;
+}
+
+.btn.primary {
+    background-color: var(--accent-red);
+    border-color: var(--accent-red);
+    color: white;
+}
+
+.btn:hover {
+    
+    background-color: white;
+    color: black;
+    border-color: white;
+}
+
+
+.hero-section {
+    height: 100vh;
+    width: 100%;
+    position: relative;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    overflow: hidden;
+}
+
+.bg-video {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    z-index: -1;
+    filter: brightness(0.7);
+    
+}
+
+.overlay {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: radial-gradient(circle, rgba(0, 0, 0, 0.1) 0%, rgba(0, 0, 0, 0.6) 100%);
+    z-index: 0;
+}
+
+.hero-content {
+    position: relative;
+    z-index: 1;
+    padding: 20px;
+}
+
+.tagline {
+    font-size: 1.5rem;
+    margin-bottom: 40px;
+    color: var(--text-primary);
+    letter-spacing: 4px;
+}
+
+
+.world-section {
+    padding: 0;
+    width: 100vw;
+    height: 100vh;
+    background-color: var(--bg-darker);
+    text-align: center;
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    overflow: hidden;
+}
+
+.world-bg-image {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: #1a1a1a;
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+    opacity: 0.3;
+    z-index: 0;
+}
+
+.world-section .content-container {
+    position: relative;
+    z-index: 1;
+    padding: 20px;
+}
+
+
+.champions-section {
+    padding: 80px 20px;
+    background-color: var(--bg-dark);
+    text-align: center;
+}
+
+.champions-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 20px;
+    max-width: 1400px;
+    margin: 40px auto 0 auto;
+}
+
+.champion-card {
+    background: #151515;
+    border: 1px solid #333;
+    display: block;
+    text-decoration: none;
+    position: relative;
+    height: 500px;
+}
+
+.card-image {
+    width: 100%;
+    height: 70%;
+    background-color: #2a2a2a;
+    background-size: cover;
+    background-position: top center;
+}
+
+.card-info {
+    padding: 20px;
+    height: 30%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    border-top: 1px solid var(--accent-gold);
+}
+
+.champion-card:hover {
+    border-color: var(--accent-gold);
+}
+
+.champion-card:hover h3 {
+    color: var(--accent-gold);
+}
+
+
+.battle-section {
+    padding: 0;
+    width: 100vw;
+    height: 100vh;
+    background-color: var(--bg-darker);
+    position: relative;
+    overflow: hidden;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.battle-showcase-item {
+    width: 100%;
+    height: 100%;
+    max-width: none;
+    margin: 0;
+    border: none;
+    box-shadow: none;
+    position: absolute;
+    top: 0;
+    left: 0;
+}
+
+.battle-video-placeholder {
+    width: 100%;
+    height: 100%;
+    padding-bottom: 0;
+    background-color: black;
+}
+
+.battle-video-placeholder video {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+
+
+
+.features-section {
+    padding: 80px 20px;
+    background-color: var(--bg-darker);
+    text-align: center;
+}
+
+.feature-list {
+    list-style: none;
+    font-size: 1.5rem;
+    font-family: var(--font-heading);
+    color: var(--text-secondary);
+}
+
+.feature-list li {
+    margin: 20px 0;
+    border-bottom: 1px solid #333;
+    padding-bottom: 20px;
+    display: inline-block;
+    width: 60%;
+}
+
+
+.download-section {
+    padding: 100px 20px;
+    background: linear-gradient(rgba(0, 0, 0, 0.7), rgba(0, 0, 0, 0.7)), #1a0505;
+    text-align: center;
+}
+
+.platform-icon {
+    display: inline-block;
+    margin: 20px;
+    font-size: 2rem;
+    font-weight: bold;
+    color: var(--text-primary);
+    border: 2px solid var(--text-primary);
+    padding: 10px 20px;
+}
+
+footer {
+    background-color: black;
+    padding: 40px 20px;
+    text-align: center;
+    border-top: 2px solid var(--accent-red);
+}
+
+.footer-content p {
+    font-size: 0.9rem;
+    color: #666;
+    margin-bottom: 10px;
+}
+
+
+
+
+@media (max-width: 1024px) {
+    h1 {
+        font-size: 2.5rem;
+    }
+
+    .champions-grid {
+        grid-template-columns: repeat(2, 1fr);
+        
+    }
+}
+
+
+@media (max-width: 768px) {
+    h1 {
+        font-size: 2rem;
+    }
+
+    h2 {
+        font-size: 2rem;
+        
+    }
+
+    .tagline {
+        font-size: 1rem;
+        letter-spacing: 2px;
+    }
+
+    .champions-grid {
+        grid-template-columns: 1fr;
+        
+    }
+
+    .hero-section {
+        height: 100vh;
+
+    }
+
+    
+    .world-section,
+    .champions-section,
+    .features-section,
+    .battle-section {
+        padding: 60px 15px;
+    }
+
+    .feature-list li {
+        width: 100%;
+        font-size: 1.2rem;
+    }
+
+    .btn {
+        padding: 12px 24px;
+        font-size: 1rem;
+        display: block;
+        width: 100%;
+        margin: 10px 0;
+    }
+
+    .cta-buttons {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        width: 100%;
+        padding: 0 20px;
+    }
+}
+
+
+
+
+.champion-nav {
+    position: absolute;
+    top: 20px;
+    left: 20px;
+    z-index: 10;
+}
+
+
+.champion-details {
+    padding: 80px 20px;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+}
+
+.lore-column {
+    flex: 1;
+    min-width: 300px;
+    padding-right: 40px;
+}
+
+.stats-column {
+    flex: 1;
+    min-width: 300px;
+}
+
+
+.gallery-grid {
+    grid-template-columns: repeat(3, 1fr);
+}
+
+@media (max-width: 768px) {
+    .champion-details {
+        flex-direction: column;
+        padding: 40px 20px;
+    }
+
+    .lore-column {
+        padding-right: 0;
+        margin-bottom: 40px;
+    }
+
+    .gallery-grid {
+        grid-template-columns: 1fr;
+    }
+}

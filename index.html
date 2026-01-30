@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>REALM OF COMBAT</title>
+    <link rel="stylesheet" href="style.css">
+    
+    <link
+        href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;700;900&family=Lato:wght@300;400;700&display=swap"
+        rel="stylesheet">
+</head>
+
+<body>
+
+    
+    <section id="hero" class="hero-section">
+        <video autoplay muted loop id="hero-video" class="bg-video" poster="assets/hero_poster.png">
+            <source src="" type="video/mp4">
+            Your browser does not support the video tag.
+        </video>
+        <div class="overlay"></div>
+        <div class="hero-content">
+            <h1 class="game-title">REALM OF COMBAT</h1>
+            <p class="tagline">ENTER THE REALM OF REAL COMBAT</p>
+            <div class="cta-buttons">
+                <button class="btn primary">PLAY NOW</button>
+                <button class="btn secondary" onclick="document.getElementById('champions').scrollIntoView()">EXPLORE
+                    CHAMPIONS</button>
+            </div>
+        </div>
+    </section>
+
+   
+    <section id="world" class="world-section">
+        <div class="world-bg-image" style="background-image: url('assets/world_bg.png'); opacity: 0.6;"></div>
+        
+        <div class="content-container">
+            <h2>THE ANCIENT WAR</h2>
+            <p>
+                In a world fractured by eternal conflict, four great factions vie for dominance.
+                From the ashes of the Old Kingdom, new powers arise.
+                Experience a gritty, realistic fantasy universe where every strike counts.
+            </p>
+        </div>
+    </section>
+
+    
+    <section id="champions" class="champions-section">
+        <h2>CHOOSE YOUR CHAMPION</h2>
+        <div class="champions-grid">
+            
+            <a href="knight.html" class="champion-card">
+                <div class="card-image" id="img-knight" style="background-image: url('assets/knight.png');"></div>
+                <div class="card-info">
+                    <h3>THE KNIGHT</h3>
+                    <p>Heavy Armor & Greatsword</p>
+                </div>
+            </a>
+            <a href="assassin.html" class="champion-card">
+                <div class="card-image" id="img-assassin" style="background-image: url('assets/assassin.png');"></div>
+                <div class="card-info">
+                    <h3>THE ASSASSIN</h3>
+                    <p>Stealth & Dual Daggers</p>
+                </div>
+            </a>
+            <a href="mage.html" class="champion-card">
+                <div class="card-image" id="img-mage" style="background-image: url('assets/mage.png');"></div>
+                <div class="card-info">
+                    <h3>THE MAGE</h3>
+                    <p>Elemental Destruction</p>
+                </div>
+            </a>
+            <a href="warrior.html" class="champion-card">
+                <div class="card-image" id="img-warrior" style="background-image: url('assets/warrior.png');"></div>
+                <div class="card-info">
+                    <h3>THE WARRIOR</h3>
+                    <p>Brute Strength & Axes</p>
+                </div>
+            </a>
+        </div>
+    </section>
+
+    
+    <section id="battle" class="battle-section">
+        <div class="battle-showcase-item">
+            <div class="battle-video-placeholder">
+                <video id="battle-video" class="hero-video" autoplay muted loop poster="assets/images/hero_bg.png">
+                    <source src="assets/PixVerse_V5.5_Image_Text_360P_Use_the_provided.mp4" type="video/mp4">
+                    Your browser does not support the video tag.
+                </video>
+                
+            </div>
+        </div>
+
+    </section>
+
+    
+    <section id="features" class="features-section">
+        <h2>GAME FEATURES</h2>
+        <ul class="feature-list">
+            <li>Real-time Physics Based Combat</li>
+            <li>Open Fantasy World</li>
+            <li>PvE & PvP Modes</li>
+            <li>Story Driven Campaign</li>
+        </ul>
+    </section>
+
+   
+    <section id="download" class="download-section">
+        <h2>COMING SOON</h2>
+        <div class="platforms">
+            <span class="platform-icon">PC</span>
+            <span class="platform-icon">XB</span>
+            <span class="platform-icon">PS</span>
+        </div>
+    </section>
+
+    
+    <footer>
+        <div class="footer-content">
+            <p>&copy; 2025 REALM OF COMBAT. All Rights Reserved.</p>
+            <p>"Steel meets steel, and only the strong survive."</p>
+        </div>
+    </footer>
+
+    
+</body>
+
+</html>
